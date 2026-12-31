@@ -7,71 +7,116 @@
 <title>A New Year Surprise ❤️</title>
 
 <style>
-* { box-sizing: border-box; }
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600;1,700&family=Lora:ital,wght@0,400;0,500;0,600;1,400;1,500;1,600&display=swap');
+
+* {
+    box-sizing: border-box;
+}
 
 body {
-  margin: 0;
-  min-height: 100vh;
-  background: linear-gradient(135deg, #100d18, #38203b, #100d18);
-  color: white;
-  font-family: Georgia, serif;
-  text-align: center;
-  padding: 35px 18px;
+    margin: 0;
+    min-height: 100vh;
+    padding: 25px 15px;
+    font-family: 'Lora', serif;
+    background-image:
+        linear-gradient(rgba(25, 10, 30, 0.52), rgba(25, 10, 30, 0.62)),
+        url('background.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    color: #fff5f5;
 }
 
 .container {
-  max-width: 650px;
-  margin: auto;
+    max-width: 650px;
+    margin: 25px auto;
+    padding: 30px 25px;
+    text-align: center;
+    background: rgba(35, 15, 40, 0.48);
+    border: 1px solid rgba(245, 213, 138, 0.55);
+    border-radius: 22px;
+    box-shadow: 0 10px 40px rgba(0,0,0,0.3);
 }
 
 h1 {
-  color: #f5d58a;
-  font-size: clamp(32px, 8vw, 48px);
+    font-family: 'Playfair Display', serif;
+    font-style: italic;
+    color: #f5d58a;
+    font-size: clamp(32px, 8vw, 48px);
+    font-weight: 600;
+    margin-bottom: 30px;
 }
 
 .message {
-  font-size: 18px;
-  line-height: 1.8;
-  color: #f5e8e8;
+    font-family: 'Lora', serif;
+    font-size: 17px;
+    font-style: italic;
+    line-height: 2;
+    color: #fff5f5;
+    letter-spacing: 0.3px;
+    margin: 24px 0;
 }
 
 .photos {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 12px;
-  margin: 30px 0;
+    display: grid;
+    grid-template-columns: 1fr;
+    margin: 30px 0;
 }
 
 .photos img {
-  width: 100%;
-  aspect-ratio: 3 / 4;
-  object-fit: cover;
-  border-radius: 15px;
-  border: 2px solid #d9b76c;
+    width: 100%;
+    height: auto;
+    max-height: 550px;
+    object-fit: contain;
+    border-radius: 15px;
+    border: 2px solid #d9b76c;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.3);
 }
 
 .footer {
-  color: #e8c77d;
-  font-size: 20px;
-  margin-top: 30px;
+    font-family: 'Playfair Display', serif;
+    font-style: italic;
+    color: #f5d58a;
+    font-size: 22px;
+    margin-top: 35px;
+    line-height: 1.9;
 }
 
-@media(max-width: 420px) {
-  .photos { grid-template-columns: 1fr; }
+@media (max-width: 600px) {
+    body {
+        padding: 12px 8px;
+        background-attachment: scroll;
+    }
+
+    .container {
+        padding: 24px 16px;
+        margin: 12px auto;
+    }
+
+    .message {
+        font-size: 16px;
+        line-height: 1.9;
+    }
 }
 </style>
 </head>
 
 <body>
+
 <div class="container">
 
 <h1>Happy New Year ❤️</h1>
 
-<p class="message">Dear Sijisha,</p>
+<p class="message">
+Dear Sijisha,
+</p>
 
 <p class="message">
-Some people make ordinary moments special,
-and some memories stay beautiful forever.
+Some souls enter our lives quietly,
+yet leave beautiful memories that time
+can never erase. No matter where life takes us,
+some bonds will always remain special. ❤️
 </p>
 
 <p class="message">
@@ -82,19 +127,23 @@ conversations and memories together.
 </p>
 
 <div class="photos">
-  <img src="photo1.jpeg" alt="A New Year letter for you">
+    <img src="photo1.jpeg" alt="A New Year letter for you">
 </div>
 
 <p class="message">
-No matter how many days pass or how far life takes us,
-may the beautiful bond of affection always remain.
+Years may pass, distance may grow,
+and countless moments may fade away,
+but the affection we hold in our hearts
+will always find its way back.
+Here's to another year of beautiful memories. ❤️✨
 </p>
 
 <div class="footer">
 With warm wishes ❤️<br>
-Jackson
+தொலைதூரத் துணை ❤️
 </div>
 
 </div>
+
 </body>
 </html>
